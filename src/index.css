@@ -1,0 +1,197 @@
+@import "tailwindcss";
+@import "katex/dist/katex.min.css";
+
+@layer base {
+  body {
+    font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+    background-color: #f8fafc;
+    color: #0f172a;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: "Outfit", "Plus Jakarta Sans", system-ui, sans-serif;
+  }
+
+  code, pre, .font-mono {
+    font-family: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+  }
+}
+
+/* Student-friendly textbook reader prose formatting */
+.book-prose {
+  font-family: "Plus Jakarta Sans", system-ui, sans-serif;
+  line-height: 1.72;
+  color: #1e293b;
+  overflow-wrap: break-word;
+}
+
+.book-prose h1.book-h1 {
+  font-family: "Outfit", sans-serif;
+  font-size: 1.75em;
+  font-weight: 700;
+  line-height: 1.25;
+  color: #0f172a;
+  margin-top: 1.8em;
+  margin-bottom: 0.7em;
+  padding-bottom: 0.35em;
+  border-bottom: 2px solid #e2e8f0;
+  text-wrap: balance;
+}
+
+.book-prose h2.book-h2 {
+  font-family: "Outfit", sans-serif;
+  font-size: 1.32em;
+  font-weight: 600;
+  line-height: 1.3;
+  color: #0f172a;
+  margin-top: 1.45em;
+  margin-bottom: 0.55em;
+  text-wrap: balance;
+}
+
+.book-prose h3.book-h3 {
+  font-family: "Outfit", sans-serif;
+  font-size: 1.12em;
+  font-weight: 600;
+  line-height: 1.35;
+  color: #1e293b;
+  margin-top: 1.15em;
+  margin-bottom: 0.4em;
+}
+
+.book-prose p {
+  margin-top: 0;
+  margin-bottom: 0.85em;
+}
+
+.book-prose ul, .book-prose ol {
+  margin: 0.5em 0 0.95em 1.5em;
+  padding: 0;
+}
+
+.book-prose ul {
+  list-style-type: disc;
+}
+
+.book-prose ol {
+  list-style-type: decimal;
+}
+
+.book-prose li {
+  margin-bottom: 0.35em;
+}
+
+.book-prose p.book-bullet {
+  display: flex;
+  align-items: baseline;
+  gap: 0.55em;
+  padding-left: 0.5em;
+}
+
+.book-prose .book-bullet-dot {
+  color: #0284c7;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.book-prose figure.book-figure {
+  margin: 1.25em auto;
+  padding: 0.9em 1.1em;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  text-align: center;
+  width: fit-content;
+  max-width: 100%;
+}
+
+.book-prose figure.book-figure img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  max-height: 520px;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  border-radius: 6px;
+}
+
+.book-prose figcaption.book-caption {
+  margin-top: 0.6em;
+  font-size: 0.88em;
+  line-height: 1.45;
+  color: #475569;
+  font-weight: 500;
+}
+
+.book-prose .book-footnote {
+  margin-top: 0.35em;
+  font-size: 0.82em;
+  color: #64748b;
+}
+
+.book-prose .book-table-wrap {
+  margin: 1.25em 0;
+  overflow-x: auto;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  background: #ffffff;
+}
+
+.book-prose .book-table-caption {
+  padding: 0.65em 1em;
+  background: #f1f5f9;
+  border-bottom: 1px solid #cbd5e1;
+  font-weight: 600;
+  font-size: 0.92em;
+  color: #0f172a;
+}
+
+.book-prose table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9em;
+  line-height: 1.45;
+}
+
+.book-prose th, .book-prose td {
+  border: 1px solid #e2e8f0;
+  padding: 0.55em 0.75em;
+  text-align: left;
+  vertical-align: top;
+}
+
+.book-prose tr:first-child td, .book-prose th {
+  background: #f8fafc;
+  font-weight: 600;
+  color: #0f172a;
+}
+
+.book-prose .book-equation {
+  margin: 1em 0;
+  padding: 0.75em 1em;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  overflow-x: auto;
+  text-align: center;
+}
+
+.book-prose .book-code {
+  margin: 1em 0;
+  padding: 0.85em 1em;
+  background: #0f172a;
+  color: #f8fafc;
+  border-radius: 8px;
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 0.88em;
+  line-height: 1.55;
+  white-space: pre-wrap;
+  overflow-x: auto;
+}
+
+.book-prose .katex-display {
+  margin: 0.35em 0;
+  overflow-x: auto;
+  overflow-y: hidden;
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Study++ Textbook Studio",
+  "description": "Merge Grade 11 FBISE MinerU textbook JSONs subject-wise and transform them into formatted, student-friendly whole-book PDFs with every image and equation in place.",
+  "requestFramePermissions": []
+}
